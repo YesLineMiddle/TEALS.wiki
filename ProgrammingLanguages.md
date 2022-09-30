@@ -1,4 +1,6 @@
-Welcome to the TEALS wiki!
+# Welcome to the TEALS wiki!
 
 Navigation
-- [programming Languages](programmingLanguages)
+* [programming Languages](programmingLanguages)
+*
+
